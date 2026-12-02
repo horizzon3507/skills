@@ -13,6 +13,9 @@ These are Cursor / Codex-style skills: folders with a `SKILL.md` plus optional e
 | [`breakable-prs`](skills/breakable-prs/) | Split a big change into a sequence or stack of small PRs, each independently mergeable to main. |
 | [`breakable-issues`](skills/breakable-issues/) | Turn a feature or milestone into a small set of tracker issues with acceptance criteria and dependency order — tasklists over issue-spam. |
 | [`breakable-work`](skills/breakable-work/) | Orchestrator: plan a whole breakdown across issues → PRs → commits as one nested plan. |
+| [`ace-design`](skills/ace-design/) | Ace visual identity: sphere rules, colors (incl. Canary), 15 expressions, states, Geist typography, motion — plus official renderer and brand assets. |
+| [`ace-expression-creator`](skills/ace-expression-creator/) | Create new Ace expressions and animations as validated JSON specs that render through the official pipeline. |
+| [`ace-motion-video`](skills/ace-motion-video/) | Storyboard, sync and render Ace motion videos (scenes, audio sync, export) from the expression specs. |
 
 ## Install
 
