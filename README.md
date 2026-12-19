@@ -8,7 +8,9 @@ These are Cursor / Codex-style skills: folders with a `SKILL.md` plus optional e
 
 | Skill | What it does |
 |-------|----------------|
-| [`hory-versioning`](skills/hory-versioning/) | Hory-style changelogs: `v` tags, channels, mixed `m` releases, surface sections. Examples for multi-surface, GNOME, and CLI apps. |
+| [`hory-versioning`](skills/hory-versioning/) | Default Hory-style changelogs for apps: Simple `MAJOR.MINOR` (no `v` by default; `v` optional), `0.x` vs `1.0` lifecycle, silent patches rolled up into the next announced release, `-alpha`/`-beta` pre-releases (no suffix for stable), mixed `m` releases, surface sections. Examples for multi-surface, GNOME, and CLI apps. |
+| [`semver-mixed`](skills/semver-mixed/) | Legacy custom SemVer-mixed changelogs: required `v` tags, `-alpha`/`-beta`/`-stable` channels, mixed `m` releases, surface sections. Opt-in only. |
+| [`semver`](skills/semver/) | Pure Semantic Versioning 2.0.0 rules (`MAJOR.MINOR.PATCH`, pre-release, build metadata, precedence) with no custom conventions. Opt-in only / libraries and SDKs. |
 | [`breakable-commits`](skills/breakable-commits/) | Split one update into a clean chain of logical commits (3 → up to 100) without spam; split existing big commits and push the series to GitHub. |
 | [`breakable-prs`](skills/breakable-prs/) | Split a big change into a sequence or stack of small PRs, each independently mergeable to main. |
 | [`breakable-issues`](skills/breakable-issues/) | Turn a feature or milestone into a small set of tracker issues with acceptance criteria and dependency order — tasklists over issue-spam. |
